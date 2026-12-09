@@ -242,6 +242,7 @@ def make_keyframes():
 
 
 if __name__ == "__main__":
+    # Stages can be run alone while iterating: audio, video, keyframes, or all.
     which = sys.argv[1] if len(sys.argv) > 1 else "all"
     if which in ("all", "audio"):
         render_audio()
